@@ -15,5 +15,18 @@ yarn virtualtours
   * To install yarn: ```brew install yarn```
   * Install nvm: ``` brew install nvm```
   * Install node.js at version 16: ```nvm install 16.14.0```
+
+* Project structure: 
+  * This project uses lerna, following the official Matterport SDK example project (https://github.com/matterport/showcase-sdk-examples) 
+  * Under "packages": 
+  * The "bundle" folder contains all the Matterport SDK files. Current version is 3.1.75.3, same as the Matterport SDK example. 
+  * The "common" and "core" folders are library functions. To be able to refer to "common" and "core" from your own project, make sure when 
+    to run ```yarn bootstrap``` then can import needed functions from '@mp/common' and '@mp/core'. 
+  * Our main project "virtualtours" is a react/react-router/typescript 
+  * The project "sandbox" is a simpler playground version for us to test around or quick start.  
+  * If want to create new projects, copy the "sandbox" folder, go to its "package.json" file, then change name to project name. Then go to 
+    overall "package.json" file and under "scripts", add ```"[project name]": "lerna run develop --scope=[project name] --stream --no- 
+    sort",```
+
  
 
