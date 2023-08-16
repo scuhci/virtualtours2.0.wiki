@@ -1,0 +1,29 @@
+{
+"extends": "../../tsconfig",
+"compilerOptions": {
+"incremental": true,
+"target": "es5",
+"lib": ["dom", "dom.iterable", "esnext"],
+"allowJs": true,
+"checkJs": true,
+"skipLibCheck": true,
+"esModuleInterop": true,
+"allowSyntheticDefaultImports": true,
+"strict": false,
+"module": "esnext",
+"moduleResolution": "node",
+"resolveJsonModule": true,
+"isolatedModules": true,
+"noEmit": true,
+"jsx": "react-jsx",
+"baseUrl": ".",
+"noEmitOnError": true,
+"noUnusedLocals": false,
+"noUnusedParameters": false,
+
+
+},
+"include": [
+"./src/**/**/*"
+],
+}
